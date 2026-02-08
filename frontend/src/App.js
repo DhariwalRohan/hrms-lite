@@ -10,7 +10,7 @@ function App() {
   const [status, setStatus] = useState("Present");
   const [dark, setDark] = useState(false);
 
-  const API = "http://127.0.0.1:8000";
+  const API = "https://hrms-backend-mhke.onrender.com";
 
   const loadEmployees = async () => {
     const res = await fetch(`${API}/employees`);
